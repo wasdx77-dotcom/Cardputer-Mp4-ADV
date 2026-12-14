@@ -2,6 +2,9 @@
 
 Ein speicherschonender MJPEG-Videoplayer für den **M5Stack Cardputer ADV** (Stamp-S3A, 8 MB Flash, kein PSRAM), optimiert für die Wiedergabe von der microSD-Karte und den Start über den **M5Launcher**.
 
+# Feritge Firmware für M5launcher
+**/.pio/build/cardputer-adv/firmware.bin**
+
 ## Warum MJPEG statt MP4?
 
 * **Kein PSRAM:** Der Stamp-S3A besitzt 8 MB Flash, aber keinen PSRAM. Das Dekodieren von H.264/MP4-Videos übersteigt hier schnell den verfügbaren RAM.
